@@ -108,7 +108,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <svg aria-hidden="true" width="34" height="26" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="3.5"/><circle cx="26" cy="12" r="3.5"/><path d="M9.5 12h4M18.5 12h4"/><rect x="13.5" y="9" width="5" height="6" rx="1.2"/></svg>
         RelayConnect
       </a>
-      <nav aria-label="Sections"><a href="#what">What it does</a><a href="#trust">Security</a><a href="#editions">Editions</a><a href="#contact">Contact</a></nav>
+      <nav aria-label="Sections"><a href="#what">What it does</a><a href="#trust">Security</a><a href="#editions">Editions</a><a href="#install">Install</a><a href="#contact">Contact</a></nav>
     </div>
   </div>
   <div class="wrap" id="top" style="padding-top:40px">
@@ -163,14 +163,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <h2>Start free. Pay when the team does.</h2>
     <div class="grid g3" style="margin-top:28px;align-items:stretch">
       <div class="card tier"><h3>Free</h3><div class="price">$0</div><ul><li>What is included: ask</li></ul><a class="btn ghost" href="https://github.com/ifinity-il/relayconnect-site/releases/latest" style="margin-top:auto">Download · coming soon</a></div>
-      <div class="card tier hot"><h3>Team / Pro</h3><div class="price">$490<small> / user / year</small></div><ul><li>What is included: ask</li></ul><a class="btn primary" href="#contact" style="margin-top:auto">Ask for a pilot</a></div>
+      <div class="card tier hot"><h3>Team / Pro</h3><div class="price">$490<small> / user / year</small></div><ul><li>Pro: ask for a pilot</li></ul><a class="btn primary" href="#contact" style="margin-top:auto">Ask for a pilot</a></div>
       <div class="card tier"><h3>Site licence</h3><div class="price">Ask<small> · per site</small></div><ul><li>Terms: ask</li></ul><a class="btn ghost" href="#contact" style="margin-top:auto">Talk to us</a></div>
     </div>
-    <p class="note" style="margin-top:14px">The installer is not published yet. Ask us what each edition includes and we will answer by e-mail.</p>
+    <p class="note" style="margin-top:14px">The Free installer is not published yet. Team / Pro is not distributed from this site.</p>
   </div>
 </section>
 
-<section class="band alt" id="contact">
+<section class="band alt" id="install">
+  <div class="wrap">
+    <p class="eyebrow">Install</p>
+    <h2>The SmartScreen prompt, and the publisher certificate</h2>
+    <p class="sub" style="margin-top:12px">The installer is not published yet. When it is, the <a href="https://github.com/ifinity-il/relayconnect-site/releases/latest">release</a> will carry <span class="mono">relayconnect-setup.exe</span>, <span class="mono">SHA256SUMS.txt</span>, the publisher certificate (<span class="mono">.cer</span>), the licence and the third-party notices.</p>
+    <div class="grid g3" style="margin-top:28px">
+      <div class="card"><h3>Why Windows may warn</h3><p>Windows SmartScreen can show "Windows protected your PC" with an unknown publisher when the installer's publisher certificate is not one Windows already trusts. The prompt does not tell you the file is harmful, and it does not tell you it is safe. Check the file yourself.</p></div>
+      <div class="card"><h3>Check the file first</h3><p>Compare the installer's SHA-256 with the line in <span class="mono">SHA256SUMS.txt</span> from the same release. In PowerShell:</p><p class="mono">Get-FileHash .\relayconnect-setup.exe -Algorithm SHA256</p><p>If the two values differ, do not run it; write to us.</p></div>
+      <div class="card"><h3>Import the certificate</h3><p>Download the <span class="mono">.cer</span> from the same release and check its SHA-256 the same way. Open it, choose Install Certificate, Current User, "Place all certificates in the following store", then Trusted Publishers. The release notes say whether it also belongs in Trusted Root Certification Authorities. Confirm the thumbprint with us before you trust it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
   <div class="wrap">
     <p class="eyebrow">Contact</p>
     <h2>Request a pilot</h2>
